@@ -1,0 +1,6 @@
+{
+  "name": "DEPOT SCHOLAR360",
+  "description": "Intelligent School Academic Management, Assessment, Ranking & Reporting Ecosystem for Police Depot 1 JHS, Accra-Tesano, Ghana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
